@@ -15,6 +15,7 @@ TODO
 * <todo: consider, diagrams of the en harmonic equivalents and key signatures to determine double sharps or flats when the enharmonic with fewer accidentals would be preferred; B/C flat,g sharp/a flat, F sharp/G flat, d sharp/e flat, D flat/C sharp, b flat/a sharp, >
 * <todo: consider, analysis in first instance of pallel keys which start on the same tone, but don't share the same key signature, how do these relate the the cof >
 * <todo: consider, LaTex for diagrams; music, mathematics, >
+* <todo: consider, dal segno on line of fifths either end,  >
 
 DONE
 * <done: consider, intent to commit>
@@ -36,6 +37,21 @@ Circle of fifths as a horizontal line.
 | shap/flat number  | 0♯/0♭ | 1♯ | 2♯ | 3♯ | 4♯ | 5♯/7♭ | 6♯/6♭ | 7♯/5♭ | 4♭ | 3♭ | 2♭ | 1♭ |
 | natural number    | 7♮    | 6♮ | 5♮ | 4♮ | 3♮ | 2♮/0♮ | 1♮/1♮ | 0♮/2♮ | 3♮ | 4♮ | 5♮ | 6♮ |
 | Clock position    | 12    | 1  | 2  | 3  | 4  | 5     | 6     | 7     | 8  | 9  | 10 | 11 |
+
+The line of fifths as cylinder
+* Consider a hollow cylinder cut in half along its vertical height access
+* The Segno mark at each end of the line of fifths is the cut line is the same Segno instance
+* So as a geometric  plain the lind of fifths is continous along it horizontal axis
+* That is moving from the far left side C major a minor to the far right side F major d minor and visa versa
+* That is moving off the far edge at either end arrives at the opposite far end 
+§                                                                       §
+|       |    |    |    |    |       |       |       |    |    |    |    |
+| :-    | :- | :- | :- | :- | :-    | :-    | :-    |:-  | :- | :- | :- |
+| C     | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F  |
+| a     | e  | b  | f♯ | c♯ | g♯/a♭ | d♯/e♭ | a♯/b♭ | f  | c  | g  | d  |
+| 0♯/0♭ | 1♯ | 2♯ | 3♯ | 4♯ | 5♯/7♭ | 6♯/6♭ | 7♯/5♭ | 4♭ | 3♭ | 2♭ | 1♭ |
+| 7♮    | 6♮ | 5♮ | 4♮ | 3♮ | 2♮/0♮ | 1♮/1♮ | 0♮/2♮ | 3♮ | 4♮ | 5♮ | 6♮ |
+| 12    | 1  | 2  | 3  | 4  | 5     | 6     | 7     | 8  | 9  | 10 | 11 |
 
 Intervals
 * Read left to right perfect fifths read right to left perfect fourths
