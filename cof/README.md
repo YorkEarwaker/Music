@@ -40,8 +40,8 @@ Circle of fifths as a horizontal line.
 
 The line of fifths as cylinder
 * Consider a hollow cylinder cut in half along its vertical height access and laid out flat
-* The Segno mark at each end of the line of fifths is the cut line is the same Segno instance
-* So as a geometric  plain the lind of fifths is continous along it horizontal axis
+* The Segno mark at each end of the line of fifths is the cut line and is the same Segno instance
+* So as a geometric  plain the line of fifths is continous along it horizontal axis
 * That is moving from the far left side C major a minor to the far right side F major d minor and visa versa
 * That is moving off the far edge at either end arrives at the opposite far end 
 ```
