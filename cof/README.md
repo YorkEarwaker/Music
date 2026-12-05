@@ -104,3 +104,7 @@ Terms
 * Musical symbols unicode [WP](https://en.wikipedia.org/wiki/Musical_Symbols_(Unicode_block))
 * List of musical symbols [WP](https://en.wikipedia.org/wiki/List_of_musical_symbols)
 * Relative key [WP](https://en.wikipedia.org/wiki/Relative_key), minor third offset
+
+Geometry
+* Cylinder, [WP](https://en.wikipedia.org/wiki/Cylinder)
+* Plain, 
