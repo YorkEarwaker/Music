@@ -46,16 +46,18 @@ The line of fifths as cylinder
 * That is moving off the far edge at either end arrives at the opposite far end 
 ```
 The cut line
-|
-v
-```
-| §     |    |    |    |    |       |       |       |    |    |    | §  |
+|                                                                       |
+v                                                                       V
+§                                                                       §
+|       |    |    |    |    |       |       |       |    |    |    |    |
 | :-    | :- | :- | :- | :- | :-    | :-    | :-    |:-  | :- | :- | :- |
 | C     | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F  |
 | a     | e  | b  | f♯ | c♯ | g♯/a♭ | d♯/e♭ | a♯/b♭ | f  | c  | g  | d  |
 | 0♯/0♭ | 1♯ | 2♯ | 3♯ | 4♯ | 5♯/7♭ | 6♯/6♭ | 7♯/5♭ | 4♭ | 3♭ | 2♭ | 1♭ |
 | 7♮    | 6♮ | 5♮ | 4♮ | 3♮ | 2♮/0♮ | 1♮/1♮ | 0♮/2♮ | 3♮ | 4♮ | 5♮ | 6♮ |
 | 12    | 1  | 2  | 3  | 4  | 5     | 6     | 7     | 8  | 9  | 10 | 11 |
+```
+
 
 Intervals
 * Read left to right perfect fifths read right to left perfect fourths
