@@ -44,7 +44,9 @@ The line of fifths as cylinder
 * So as a geometric  plain the lind of fifths is continous along it horizontal axis
 * That is moving from the far left side C major a minor to the far right side F major d minor and visa versa
 * That is moving off the far edge at either end arrives at the opposite far end 
+
 §                                                                       §
+
 |       |    |    |    |    |       |       |       |    |    |    |    |
 | :-    | :- | :- | :- | :- | :-    | :-    | :-    |:-  | :- | :- | :- |
 | C     | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F  |
