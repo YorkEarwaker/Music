@@ -15,10 +15,10 @@ TODO
 * <todo: consider, diagrams of the en harmonic equivalents and key signatures to determine double sharps or flats when the enharmonic with fewer accidentals would be preferred; B/C flat,g sharp/a flat, F sharp/G flat, d sharp/e flat, D flat/C sharp, b flat/a sharp, >
 * <todo: consider, analysis in first instance of pallel keys which start on the same tone, but don't share the same key signature, how do these relate the the cof >
 * <todo: consider, LaTex for diagrams; music, mathematics, >
-* <todo: consider, dal segno on line of fifths either end,  >
 
 DONE
 * <done: consider, intent to commit>
+* <done: consider, dal segno on line of fifths either end,  >
 
 ## Output - 
 Various diagrams tbd.
@@ -46,7 +46,6 @@ The line of fifths as cylinder
 * That is moving off the far edge at either end arrives at the opposite far end 
 
 §                                                                       §
-
 |       |    |    |    |    |       |       |       |    |    |    |    |
 | :-    | :- | :- | :- | :- | :-    | :-    | :-    |:-  | :- | :- | :- |
 | C     | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F  |
