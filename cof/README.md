@@ -8,7 +8,7 @@ See also
 ## Notes
 
 Objectives
-* Trying to make sence of the circle of fifths.
+* Trying to make sense of the circle of fifths.
 
 ## Status
 TODO
