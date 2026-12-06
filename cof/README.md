@@ -8,7 +8,7 @@ See also
 ## Notes
 
 Objectives
-* Trying to make sense of the circle of fifths.
+* Trying to make sence of the circle of fifths.
 
 ## Status
 TODO
@@ -49,8 +49,6 @@ The cut line
 |                                                                       |
 v                                                                       V
 §                                                                       §
-|       |    |    |    |    |       |       |       |    |    |    |    |
-| :-    | :- | :- | :- | :- | :-    | :-    | :-    |:-  | :- | :- | :- |
 | C     | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F  |
 | a     | e  | b  | f♯ | c♯ | g♯/a♭ | d♯/e♭ | a♯/b♭ | f  | c  | g  | d  |
 | 0♯/0♭ | 1♯ | 2♯ | 3♯ | 4♯ | 5♯/7♭ | 6♯/6♭ | 7♯/5♭ | 4♭ | 3♭ | 2♭ | 1♭ |
