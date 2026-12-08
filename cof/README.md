@@ -86,8 +86,32 @@ Discussion of circles and lines, two dimentional geometry
 * <todo: consider, three dimentional geometry, riemmannian geometry, tensors, for cof but also for additional related concepts, consider geodesics of musical lines for a particular voice, >
 
 Halves of circle of fifths, accounting for clutter a bottom of cof, overlap of $60^\circ$ at lower part of cof
-* $180^\circ$ + $30^\circ$ = seven arcs of $30^\circ$
+* $180^\circ$ + $30^\circ$ = seven arcs of $30^\circ$ = 210^\circ$
 
+Geometric shapes - transformations between them, grids, arcs, diagrams, pictures, 
+* torus, 3d
+* cylinder, 3d 
+* plain, 2d
+* circle, 2d 
+* line, 1d
+* point, 0d, consider multiple coordinates x y z in 3d space, 4d space time, 
+
+Dimentionality - how is this relevant? consider information sets, moving beyond cof to scoring and complex data sets reprsenting specific physics of sound
+* scalar 0d, vector 1d, matrix 2d, tensor 3d+
+* e.g. 12 tone music matrix, how does this relate to cof?dimentionalisty of a point
+
+Point function? - how is this relevant? the transformations? 
+* point function, scalar point fuction, vector point function, gradient of a scalar point function, divergence of a vector point functoin, curl of a vector point function
+
+Chords - in relation to cof, in relation to cof geometry, a manifold?, in relation to dimentionality?
+* dyad, 2 notes, rootless? 
+* triad, 3 notes
+* tetrad, 4 notes, seventh chords
+* pentrad, 5 notes
+* hexad, 6 notes
+* heptad, 7 notes
+* octad, 8 notes
+* ... others to consider?
 ## References
 
 Terms
