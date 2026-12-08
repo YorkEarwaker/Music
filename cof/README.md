@@ -15,6 +15,10 @@ TODO
 * <todo: consider, diagrams of the en harmonic equivalents and key signatures to determine double sharps or flats when the enharmonic with fewer accidentals would be preferred; B/C flat,g sharp/a flat, F sharp/G flat, d sharp/e flat, D flat/C sharp, b flat/a sharp, >
 * <todo: consider, analysis in first instance of pallel keys which start on the same tone, but don't share the same key signature, how do these relate the the cof >
 * <todo: consider, LaTex for diagrams; music, mathematics, >
+* <todo: consider, fill out grid so that each grid square has two enharmonic equivalent notes? double sharps? double flats? each grid square has two notes, which would be difficult to score but inteesting nontheless, for completeness, relation to geometry? other mathematical concepts? >
+* <todo: consider, scales, in geometric form, >
+* <todo: consider, chords in geometric form, >
+* <todo: consider, score in regard to tensor, time as coordinate system in 3d space, each voice as a path through 3d shape, cummulative paths through a 'block', and as cloased manifold, >
 
 DONE
 * <done: consider, intent to commit>
@@ -112,6 +116,7 @@ Chords - in relation to cof, in relation to cof geometry, a manifold?, in relati
 * heptad, 7 notes
 * octad, 8 notes
 * ... others to consider?
+
 ## References
 
 Terms
