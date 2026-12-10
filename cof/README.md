@@ -117,7 +117,7 @@ Discussion of circles and lines, two dimentional geometry
 * <todo: consider, three dimentional geometry, riemmannian geometry, tensors, for cof but also for additional related concepts, consider geodesics of musical lines for a particular voice, >
 
 Halves of circle of fifths, accounting for clutter a bottom of cof, overlap of $60^\circ$ at lower part of cof
-* $180^\circ$ + $30^\circ$ = seven arcs of $30^\circ$ = 210^\circ$
+* $180^\circ$ + $30^\circ$ = seven arcs of $30^\circ$ = $210^\circ$
 
 Geometric shapes - transformations between them, grids, arcs, diagrams, pictures, 
 * torus, 3d
