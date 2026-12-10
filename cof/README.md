@@ -80,13 +80,15 @@ The line of fifths as torus
 * With the major keys on the outer torus donught curve
 * With the minor keys on the inner torus donught curve
 ```
+Cylinder viewed as container tank
 Vertical edges joined
 |                                                                            |
 V                                                                            V  
 | C      | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F      |
 | a      | e  | b  | f♯ | c♯ | g♯/a♭ | d♯/e♭ | a♯/b♭ | f  | c  | g  | d      |
 
-                                                                              <-- Horizontal edged joined 
+Cylinder viewed as straw
+                                                                              <-- Horizontal edges joined 
 | C      | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F      |
 | a      | e  | b  | f♯ | c♯ | g♯/a♭ | d♯/e♭ | a♯/b♭ | f  | c  | g  | d      |
                                                                               <--
