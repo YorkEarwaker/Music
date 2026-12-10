@@ -67,6 +67,17 @@ v                                                                       V
 | §      |    |    |    |    |       |       |       |    |    |    | D.S. > |
 | < D.S. |    |    |    |    |       |       |       |    |    |    | §      |
 
+The line of fifths as torus
+* Vertical edges joined, cylinder viewed as container tank
+* Horizontal edges joined, cylinder viewed as straw
+* When both horizontal edges and vertical edges are joined the line of fifths becomes the torus of fifths 
+* With the major keys on the outer torus donught curve
+* With the minor keys on the inner torus donught curve
+| :-     | :- | :- | :- | :- | :-    | :-    | :-    |:-  | :- | :- | :-     |
+| C      | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F      |
+| a      | e  | b  | f♯ | c♯ | g♯/a♭ | d♯/e♭ | a♯/b♭ | f  | c  | g  | d      |
+
+
 Intervals
 * Read left to right perfect fifths read right to left perfect fourths
 * So the circle of fifths clockwise is also the circle of fourths anti clockwise
