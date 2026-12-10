@@ -42,6 +42,12 @@ Circle of fifths as a horizontal line.
 | natural number    | 7♮    | 6♮ | 5♮ | 4♮ | 3♮ | 2♮/0♮ | 1♮/1♮ | 0♮/2♮ | 3♮ | 4♮ | 5♮ | 6♮ |
 | Clock position    | 12    | 1  | 2  | 3  | 4  | 5     | 6     | 7     | 8  | 9  | 10 | 11 |
 
+```
+| C     | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F  |
+------------------------------------------------------------------------- <-- The line, of the line of fifths
+| a     | e  | b  | f♯ | c♯ | g♯/a♭ | d♯/e♭ | a♯/b♭ | f  | c  | g  | d  |
+```
+
 The line of fifths as cylinder
 * Consider a hollow cylinder cut in half along its vertical height access and laid out flat
 * The Segno mark at each end of the line of fifths is the cut line and is the same Segno instance
