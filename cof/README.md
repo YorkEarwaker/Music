@@ -81,7 +81,7 @@ The line of fifths as torus
 * With the minor keys on the inner torus doughnut curve
 ```
 Cylinder viewed as container tank
-Vertical edges joined
+                                                                             Vertical edges joined
 |                                                                            |
 V                                                                            V  
 | C      | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F      |
