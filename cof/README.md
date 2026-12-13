@@ -77,8 +77,8 @@ The line of fifths as torus
 * Vertical edges joined, cylinder viewed as container tank
 * Horizontal edges joined, cylinder viewed as straw
 * When both horizontal edges and vertical edges are joined the line of fifths becomes the torus of fifths 
-* With the major keys on the outer torus donught curve
-* With the minor keys on the inner torus donught curve
+* With the major keys on the outer torus doughnut curve
+* With the minor keys on the inner torus doughnut curve
 ```
 Cylinder viewed as container tank
 Vertical edges joined
