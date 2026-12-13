@@ -88,7 +88,8 @@ V                                                                            V
 | a      | e  | b  | f♯ | c♯ | g♯/a♭ | d♯/e♭ | a♯/b♭ | f  | c  | g  | d      |
 
 Cylinder viewed as straw
-                                                                              <-- Horizontal edges joined 
+                                                                             Horizontal edges joined 
+                                                                              <-- 
 | C      | G  | D  | A  | E  | B/C♭  | F♯/G♭ | C♯/D♭ | A♭ | E♭ | B♭ | F      |
 | a      | e  | b  | f♯ | c♯ | g♯/a♭ | d♯/e♭ | a♯/b♭ | f  | c  | g  | d      |
                                                                               <--
